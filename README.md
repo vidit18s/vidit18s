@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/viditmalhotra"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="https://twitter.com/viditmalhotra13"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"/></a>
-  <a href="https://zeyman.home.blog"><img src="https://img.shields.io/badge/Blog-FF5722?style=for-the-badge&logo=blogger&logoColor=white"/></a>
+  <a href="https://zeyman.home.blog"><img src="https://img.shields.io/badge/Tech%20Blog%20(archived)-FF5722?style=for-the-badge&logo=blogger&logoColor=white"/></a>
 </p>
 
 ---
