@@ -22,7 +22,7 @@ Passionate about **explainable AI**, **NLP**, and turning messy raw data into cl
 - 🎓 MSc Data Science & AI — Distinction, University of Liverpool
 - 🔭 Currently working on ML & NLP projects
 - 🌱 Always exploring new techniques in deep learning and search systems
-- 💬 Ask me about XGBoost, SHAP, RAG systems, or semantic search
+- 💬 Ask me about XGBoost, SHAP, healthcare analytics, RAG systems, or semantic search
 - 📫 Reach me at **viditmallhotra@gmail.com**
 - ⭐ Open to collaborating on AI/ML projects
 
@@ -74,6 +74,7 @@ Passionate about **explainable AI**, **NLP**, and turning messy raw data into cl
 | [🔍 Churn Prediction](https://github.com/vidit18s/churn-prediction) | XGBoost pipeline with SHAP explainability — **0.84 ROC-AUC** on 7,043 records | Python, XGBoost, SHAP |
 | [🎥 Video Keyword Search](https://github.com/vidit18s/Keyword-Indexing-of-Subtitled-Videos) | Hybrid semantic search + RAG system using FAISS & BM25 — **95% Precision@10** | Python, MPNet, Flan-T5 |
 | [📊 SaaS Churn Dashboard](https://github.com/vidit18s/saas-churn-dashboard) | Interactive revenue & churn analytics dashboard with real-time filters | Streamlit, Plotly |
+| [🩺 Diabetes Risk Scorer](https://github.com/vidit18s/diabetes-risk-scorer) | End-to-end ML pipeline predicting diabetes risk with SHAP explainability — **0.83 ROC-AUC**. SQL analysis across 768 patients | Python, XGBoost, SHAP, SQL |
 
 ---
 
